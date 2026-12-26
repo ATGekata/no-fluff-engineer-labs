@@ -1,0 +1,17 @@
+# OS / Editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Local lab scratch files
+*.log
+*.img
+*.tmp
+.env
+*.key
+*.pem
