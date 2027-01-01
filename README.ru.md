@@ -8,7 +8,7 @@
 [![RUTUBE](https://img.shields.io/badge/RUTUBE-30192398-00A8E8)](https://rutube.ru/channel/30192398)
 [![License: MIT](https://img.shields.io/badge/License-MIT-10B981.svg)](./LICENSE)
 
-> **Учебные стенды, скрипты диагностики, схемы и шпаргалки к выпускам YouTube-канала [«Инженер без воды»](https://www.youtube.com/@NoFluffEngineer).**
+> **Учебные стенды, скрипты диагностики, схемы и шпаргалки от Алексея (Alex), Linux-инженера, к выпускам YouTube-канала [«Инженер без воды»](https://www.youtube.com/@NoFluffEngineer).**
 > Практический Linux, Homelab (`Proxmox VE`, `TrueNAS SCALE`, `ZFS`, `OpenWrt`) и локальный ИИ — от реальных поломок к надёжной инфраструктуре. Без мотивационных клише и «воды».
 
 ---

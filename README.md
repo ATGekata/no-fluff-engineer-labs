@@ -6,7 +6,7 @@
 [![YouTube RU](https://img.shields.io/badge/YouTube%20RU-%40NoFluffEngineer-E63946?logo=youtube&logoColor=white)](https://www.youtube.com/@NoFluffEngineer)
 [![License: MIT](https://img.shields.io/badge/License-MIT-C026D3.svg)](./LICENSE)
 
-> **Reproducible lab environments, diagnostic scripts, architecture diagrams, and cheat sheets for [No Fluff Engineer](https://www.youtube.com/@NoFluffEngineerEN).**
+> **Reproducible lab environments, diagnostic scripts, architecture diagrams, and cheat sheets by Alex (Linux Systems Engineer) for [No Fluff Engineer](https://www.youtube.com/@NoFluffEngineerEN).**
 > Practical Linux, Homelab (`Proxmox VE`, `TrueNAS SCALE`, `ZFS`, `OpenWrt`), and local AI — from real-world failures to reliable infrastructure. Zero fluff.
 
 ---
