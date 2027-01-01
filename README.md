@@ -1,37 +1,34 @@
-# Инженер без воды — Linux & SRE Labs (`@NoFluffEngineer`)
+**English** | [Русский](./README.ru.md)
 
-[![YouTube](https://img.shields.io/badge/YouTube-%40NoFluffEngineer-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@NoFluffEngineer)
-[![Telegram](https://img.shields.io/badge/Telegram-%40NoFluffEngineer-26A5E4?logo=telegram&logoColor=white)](https://t.me/NoFluffEngineer)
-[![VK Видео](https://img.shields.io/badge/VK_%D0%92%D0%B8%D0%B4%D0%B5%D0%BE-%40nofluffengineer-0077FF?logo=vk&logoColor=white)](https://vkvideo.ru/@nofluffengineer)
-[![RUTUBE](https://img.shields.io/badge/RUTUBE-30192398-00A8E8)](https://rutube.ru/channel/30192398)
-[![License: MIT](https://img.shields.io/badge/License-MIT-10B981.svg)](./LICENSE)
+# No Fluff Engineer — Linux & SRE Labs
 
-> **Учебные стенды, скрипты диагностики, схемы и шпаргалки к выпускам YouTube-канала [«Инженер без воды»](https://www.youtube.com/@NoFluffEngineer).**
-> Практический Linux, Homelab (`Proxmox VE`, `TrueNAS SCALE`, `ZFS`, `OpenWrt`) и локальный ИИ — от реальных поломок к надёжной инфраструктуре. Без мотивационных клише и «воды».
+[![YouTube EN](https://img.shields.io/badge/YouTube%20EN-%40NoFluffEngineerEN-A855F7?logo=youtube&logoColor=white)](https://www.youtube.com/@NoFluffEngineerEN)
+[![YouTube RU](https://img.shields.io/badge/YouTube%20RU-%40NoFluffEngineer-E63946?logo=youtube&logoColor=white)](https://www.youtube.com/@NoFluffEngineer)
+[![License: MIT](https://img.shields.io/badge/License-MIT-C026D3.svg)](./LICENSE)
+
+> **Reproducible lab environments, diagnostic scripts, architecture diagrams, and cheat sheets for [No Fluff Engineer](https://www.youtube.com/@NoFluffEngineerEN).**
+> Practical Linux, Homelab (`Proxmox VE`, `TrueNAS SCALE`, `ZFS`, `OpenWrt`), and local AI — from real-world failures to reliable infrastructure. Zero fluff.
 
 ---
 
-## Выпуски и лабораторные стенды
+## Episodes & Labs
 
-| Выпуск | Рубрика | Тема | Материалы |
+| Episode | Track | Topic | Lab |
 | :---: | :---: | :--- | :--- |
-| **`EP-01`** | Боевой Linux | **Диск забит на 100% (`df -h`), а `du` показывает пустоту** — поиск удалённого открытого файла через `lsof +L1` и `/proc/<PID>/fd`, очистка без рестарта и ловушка `O_APPEND` / `sparse file` | [Открыть лабу →](./episodes/EP-01-disk-full-deleted-fd/) |
+| **`EP-01`** | Production Linux | **Disk at 100% (`df -h`), yet `du` looks empty** — tracking deleted open file descriptors with `lsof +L1` and `/proc/<PID>/fd`, freeing space without restart, and the `O_APPEND` / sparse file trap | [Open lab →](./episodes/EP-01-disk-full-deleted-fd/) |
 
 ---
 
-## Правила безопасности
+## Safety Rules
 
-- **Только личный учебный стенд!** Все скрипты `setup_lab.sh` предназначены исключительно для изолированной учебной ВМ (`Rocky Linux 9/10`, `AlmaLinux`, `Ubuntu`). **Не запускайте их на рабочих серверах.**
-- Каждый сценарий моделирует сбой безопасно (например, через изолированный loop-образ в `/mnt/demo`), не затрагивая корневой раздел `/` хоста, и включает скрипт полного отката `rollback.sh`.
-- Все материалы обезличены и проверены на отсутствие паролей, токенов, корпоративных конфигураций и приватных данных.
+- **Personal lab VM only.** Every `setup_lab.sh` script is built strictly for an isolated test VM (`Rocky Linux 9/10`, `AlmaLinux`, `Ubuntu`). **Never run them on production hosts.**
+- Each scenario simulates the failure safely (e.g., an isolated loop-mounted image at `/mnt/demo`) without risking the host root filesystem `/`, and includes a full teardown script (`rollback.sh`).
+- All labs and scripts are sanitized and free of passwords, tokens, proprietary configurations, or private data.
 
 ---
 
-## Ссылки
+## Links
 
-- **YouTube:** [youtube.com/@NoFluffEngineer](https://www.youtube.com/@NoFluffEngineer)
-- **VK Видео:** [vkvideo.ru/@nofluffengineer](https://vkvideo.ru/@nofluffengineer)
-- **Группа ВК:** [vk.ru/nofluffengineer](https://vk.ru/nofluffengineer)
-- **RUTUBE:** [rutube.ru/channel/30192398](https://rutube.ru/channel/30192398)
-- **Telegram (конспекты и команды):** [t.me/NoFluffEngineer](https://t.me/NoFluffEngineer)
-- **Связь:** `NoFluffEngineer@outlook.com`
+- **YouTube (EN):** [youtube.com/@NoFluffEngineerEN](https://www.youtube.com/@NoFluffEngineerEN)
+- **GitHub:** [github.com/ATGekata/no-fluff-engineer-labs](https://github.com/ATGekata/no-fluff-engineer-labs)
+- **Contact:** `NoFluffEngineer@outlook.com`
